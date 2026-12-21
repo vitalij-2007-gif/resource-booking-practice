@@ -43,16 +43,14 @@ npm run preview  # предпросмотр сборки
 
 ## Деплой
 
-Проект собирается в папку `docs/`, и GitHub Pages настроен на публикацию
+Проект собирается в папку `docs/`, GitHub Pages настроен на публикацию
 из ветки `main`, каталог `/docs`:
 
 ```bash
 npm run build -- --outDir docs --emptyOutDir
 ```
 
-Затем изменения из `docs/` коммитятся в `main` — Pages обновляется автоматически.
-Альтернатива: GitHub Actions (`.github/workflows/deploy.yml`), если в репозитории
-включён Source = GitHub Actions.
+Затем изменения из `docs/` фиксируются в `main` — Pages обновляется автоматически.
 
 ## Структура
 
